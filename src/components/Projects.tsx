@@ -41,11 +41,11 @@ export function Projects() {
     <section
       className="container projects"
       id="projects"
-      aria-label="Portfolio"
+      aria-labelledby="projects-title"
       aria-roledescription="carousel"
     >
       <div className="projects-heading">
-        <SectionTitle label="Portfolio">Featured Projects</SectionTitle>
+        <SectionTitle id="projects-title">Featured Projects</SectionTitle>
         <div className="project-controls">
           <span className="project-count">{projects.length} projects</span>
           <button

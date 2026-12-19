@@ -21,7 +21,7 @@ npm run preview
 
 ## Content
 
-- [Profile and technologies](src/profile.ts) supplies contact links, the core stack, and technical skills.
+- [Profile and technologies](src/profile.ts) supplies contact links and technical skills.
 - [Featured projects](src/projects.ts) keeps all seven CV entries. Five are visible. Remove `hidden: true` on Holivo Travel or Deltabook to restore them. Desktop shows up to six cards, smaller screens show four or two, with arrows for additional projects.
 - [About](src/components/About.tsx) holds the biography, AI tools, and an illustrative prompt. [Background](src/components/Background.tsx) holds the technical skills, experience, and services.
 - [The CV](public/Usama_Iqbal_CV.pdf) and contact details are public when deployed.

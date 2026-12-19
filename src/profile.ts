@@ -42,13 +42,3 @@ export const skills = {
   'Git & GitHub': github,
   'REST APIs': null,
 }
-
-export type Skill = keyof typeof skills
-export const coreSkills: Skill[] = [
-  'Laravel',
-  'React',
-  'PHP',
-  'JavaScript',
-  'MySQL',
-  'Tailwind CSS',
-]

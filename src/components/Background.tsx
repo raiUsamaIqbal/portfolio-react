@@ -1,10 +1,10 @@
 import {
+  ArrowRight,
+  Braces,
   BriefcaseBusiness,
   CalendarDays,
   CircleCheck,
-  ArrowRight,
   LayoutDashboard,
-  Link2,
   MessageSquareCode,
   MonitorSmartphone,
   ServerCog,
@@ -17,16 +17,31 @@ import { SectionTitle } from './SectionTitle'
 
 export function Skills() {
   return (
-    <section id="skills" className="container split">
-      <SectionTitle>Technical Skills</SectionTitle>
-      <ul className="skills">
-        {Object.entries(skills).map(([name, icon]) => (
-          <li key={name}>
-            {icon ? <img src={icon} alt="" width="28" height="28" /> : <Link2 />}
-            {name}
-          </li>
-        ))}
-      </ul>
+    <section id="skills" className="skills-section" aria-labelledby="skills-title">
+      <div className="skills-layout">
+        <div className="skills-intro">
+          <SectionTitle id="skills-title" accent="Skills">
+            Technical
+          </SectionTitle>
+          <p>
+            A practical toolkit I use to build modern, scalable, and reliable web
+            solutions.
+          </p>
+          <a className="button" href="#projects">
+            View My Work <ArrowRight aria-hidden="true" />
+          </a>
+        </div>
+        <ul className="skills">
+          {Object.entries(skills).map(([name, icon]) => (
+            <li key={name}>
+              <span className="skill-icon" aria-hidden="true" data-skill={name}>
+                {icon ? <img src={icon} alt="" width="32" height="32" /> : <Braces />}
+              </span>
+              {name}
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   )
 }
@@ -44,7 +59,7 @@ export function Experience() {
       className="container light-panel experience"
       aria-labelledby="experience-title"
     >
-      <SectionTitle id="experience-title" label="Career" accent="Experience">
+      <SectionTitle id="experience-title" accent="Experience">
         Work
       </SectionTitle>
       <article className="job">
@@ -117,9 +132,7 @@ export function Services() {
       aria-labelledby="services-title"
     >
       <div className="services-intro">
-        <SectionTitle id="services-title" label="What I offer">
-          Services
-        </SectionTitle>
+        <SectionTitle id="services-title">Services</SectionTitle>
         <p>
           A range of development services to turn your ideas into scalable, modern
           solutions.
@@ -138,9 +151,6 @@ export function Services() {
               <h3>{title}</h3>
               <p>{description}</p>
             </div>
-            <span className="service-arrow" aria-hidden="true">
-              <ArrowRight />
-            </span>
           </li>
         ))}
       </ul>

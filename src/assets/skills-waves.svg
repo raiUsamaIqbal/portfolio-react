@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 724" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="top" x2="0" y2="1">
+      <stop stop-color="#f8f4f4" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#f8f4f4"/>
+      <stop offset="1" stop-color="#f8f4f4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop stop-color="#f6ebe4"/>
+      <stop offset="1" stop-color="#faf4f0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2=".9" y1=".6" y2="0">
+      <stop stop-color="#fcf7f3"/>
+      <stop offset=".55" stop-color="#f6ebe0"/>
+      <stop offset="1" stop-color="#f6ebe0" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#top)" opacity=".65" d="M0 0H124Q353 69 655 0H2172V19C1970 65 1670 212 1400 233H0Z"/>
+  <path fill="url(#top)" opacity=".8" d="M2172 19C1992 58 1820 148 1620 200H2172Z"/>
+  <path fill="url(#sand)" d="M300 633C546 722 735 629 973 629S1332 710 1520 681S1934 576 2172 639V724H300Z"/>
+  <path fill="url(#edge)" d="M0 604C201 542 301 689 758 724H0Z"/>
+</svg>

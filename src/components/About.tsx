@@ -62,7 +62,6 @@ export function About() {
   return (
     <section id="about" className="container about" aria-labelledby="about-title">
       <div className="about-intro">
-        <p className="eyebrow">Full-stack developer</p>
         <h2 id="about-title">
           About <span>me.</span>
         </h2>

@@ -74,7 +74,6 @@ export function Contact() {
       aria-labelledby="contact-title"
     >
       <div className="contact-copy">
-        <p className="eyebrow">Get in touch</p>
         <h2 id="contact-title">
           Let’s <span>Talk.</span>
         </h2>

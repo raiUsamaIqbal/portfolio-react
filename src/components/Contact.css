@@ -11,23 +11,8 @@
 .contact-copy {
   align-self: end;
 }
-.contact-copy .eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 1em;
-  font-size: 0.95em;
-  font-weight: 540;
-  letter-spacing: 0.1em;
-}
-.contact-copy .eyebrow::before {
-  content: '';
-  width: 1.9em;
-  height: 2px;
-  background: #b68731;
-}
 .contact-copy h2 {
-  margin: 0.27em 0 0.2em -0.045em;
-  font-size: 4.23em;
+  margin: 0 0 0.2em -0.045em;
   line-height: 1;
   font-weight: 650;
   letter-spacing: -0.04em;
@@ -308,9 +293,6 @@
   .contact-field svg {
     left: 0.83em;
   }
-  .contact-copy h2 {
-    font-size: 3.85em;
-  }
   .contact-copy h2 + p {
     font-size: 1.04em;
   }
@@ -345,9 +327,6 @@
   .contact-banner {
     padding-inline: 1.3em;
   }
-  .contact-copy h2 {
-    font-size: 3.4em;
-  }
   .contact-details {
     font-size: 0.94em;
   }
@@ -371,13 +350,6 @@
   }
   .contact-copy {
     text-align: center;
-  }
-  .contact-copy .eyebrow {
-    justify-content: center;
-    font-size: 0.79em;
-  }
-  .contact-copy h2 {
-    font-size: clamp(2.7rem, 12vw, 3.6rem);
   }
   .contact-copy h2 + p {
     margin-inline: auto;
