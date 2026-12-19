@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2350 240" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="0.16" y2="1">
+      <stop stop-color="#ecd8bd"/>
+      <stop offset="1" stop-color="#f4ede8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#edd9c0" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#edd9c0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave)" d="M0 101C125 132 255 198 385 198C575 198 692 64 927 28S1770 120 2350 156V240H0Z"/>
+  <path fill="url(#edge)" d="M0 101C180 153 330 230 655 240H0Z"/>
+</svg>
